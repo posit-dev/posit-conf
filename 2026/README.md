@@ -105,7 +105,7 @@ Where I work, one of the teams used to write property appraisal reports in a spr
 We wanted to design an app that helped them to create the report, to just enter the parameters and pictures, and let the program do the formatting, the calculations, download the report, and saving the information into the cloud facilitating the data extraction.
 And this is how we came out with PAO, which can be translated as Platform for appraisals Online, an app written in R via shinyapps, that uses officeR, flextable, bslib, etc, connects to AWS’ S3 and RDS, to save pictures and data into databases, facilitating their daily work. 
 
-📁 Materials Not Available | 📹 [YouTube Link](https://youtu.be/dAWhYI1Ss1g)
+📁 Materials Not Available | 📹 [YouTube Link](https://youtu.be/hjR5sYS3NnM)
 
     
 
